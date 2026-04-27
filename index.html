@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun Chavan | Portfolio</title>
+    <meta name="description" content="Portfolio of Arjun Chavan featuring AI-enabled full-stack projects, technical skills, and experience highlights.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#18181b",
+                        paper: "#f7f3eb",
+                        mist: "#ebe4d8",
+                        pine: "#0f766e",
+                        coral: "#c2410c",
+                        plum: "#6d28d9",
+                        slate: "#475569"
+                    },
+                    fontFamily: {
+                        sans: ["Space Grotesk", "system-ui", "sans-serif"],
+                        serif: ["Cormorant Garamond", "Georgia", "serif"]
+                    },
+                    boxShadow: {
+                        panel: "0 24px 70px rgba(24, 24, 27, 0.08)"
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-paper text-ink selection:bg-pine/20">
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute inset-x-0 top-0 h-[32rem] bg-[radial-gradient(circle_at_top,_rgba(15,118,110,0.16),_transparent_55%),radial-gradient(circle_at_18%_18%,_rgba(194,65,12,0.14),_transparent_38%),linear-gradient(180deg,_#fffdf8,_#f7f3eb)]"></div>
+        <div class="absolute inset-0 opacity-40 [background-image:linear-gradient(rgba(24,24,27,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(24,24,27,0.06)_1px,transparent_1px)] [background-size:72px_72px] [mask-image:linear-gradient(to_bottom,black,transparent_88%)]"></div>
+    </div>
+
+    <header id="navbar" class="sticky top-0 z-50 border-b border-transparent transition-all duration-300">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8">
+            <a href="#hero" class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full border border-ink/10 bg-white/75 text-sm font-bold tracking-[0.24em] text-pine shadow-sm">AC</span>
+                <span class="hidden text-sm font-medium text-slate sm:block">Arjun Chavan</span>
+            </a>
+            <nav class="hidden items-center gap-8 text-sm font-medium text-slate md:flex">
+                <a href="#projects" class="transition hover:text-ink">Projects</a>
+                <a href="#skills" class="transition hover:text-ink">Skills</a>
+                <a href="#experience" class="transition hover:text-ink">Experience</a>
+                <a href="#contact" class="transition hover:text-ink">Contact</a>
+            </nav>
+            <button id="mobile-toggle" class="rounded-full border border-ink/10 bg-white/70 p-2.5 text-ink md:hidden" aria-label="Toggle navigation">
+                <i data-lucide="menu" class="h-5 w-5"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mx-5 mb-4 hidden rounded-3xl border border-ink/10 bg-white/90 p-4 shadow-panel md:hidden">
+            <div class="flex flex-col gap-3 text-sm font-medium text-slate">
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="mx-auto grid min-h-[calc(100vh-5rem)] max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1.2fr_0.8fr] lg:px-8 lg:py-24">
+            <div class="flex flex-col justify-center">
+                <div class="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-ink/10 bg-white/70 px-4 py-2 text-xs font-medium uppercase tracking-[0.24em] text-slate">
+                    <span class="h-2 w-2 rounded-full bg-pine"></span>
+                    Full-Stack Developer
+                </div>
+                <p class="font-serif text-2xl italic text-coral sm:text-3xl">Portfolio crafted from resume notes and public GitHub work.</p>
+                <h1 class="mt-4 max-w-4xl text-5xl font-bold leading-[0.95] sm:text-6xl lg:text-7xl">
+                    Building practical AI tools and clean web products that scale with the problem.
+                </h1>
+                <p class="mt-8 max-w-2xl text-lg leading-8 text-slate">
+                    I am a strong problem-solver with clear communication and a bias toward building scalable systems that feel useful in the real world.
+                    I learn quickly, work comfortably across frontend and backend layers, and bring AI features into products with an engineering-first mindset.
+                </p>
+                <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                    <a href="#projects" class="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-pine">
+                        <i data-lucide="sparkles" class="h-4 w-4"></i>
+                        Explore Projects
+                    </a>
+                    <a href="https://github.com/chavanarjun" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-white/80 px-6 py-3 text-sm font-semibold text-ink transition hover:-translate-y-0.5 hover:border-pine/30 hover:text-pine">
+                        <i data-lucide="github" class="h-4 w-4"></i>
+                        View GitHub
+                    </a>
+                </div>
+                <div class="mt-12 flex flex-wrap gap-4 text-sm text-slate">
+                    <a href="mailto:arjunchavan060804@gmail.com" class="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white/70 px-4 py-2 transition hover:border-coral/30 hover:text-coral">
+                        <i data-lucide="mail" class="h-4 w-4"></i>
+                        arjunchavan060804@gmail.com
+                    </a>
+                    <a href="tel:+917506704030" class="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white/70 px-4 py-2 transition hover:border-coral/30 hover:text-coral">
+                        <i data-lucide="phone" class="h-4 w-4"></i>
+                        +91 7506704030
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex items-center">
+                <div class="w-full rounded-[2rem] border border-ink/10 bg-white/80 p-6 shadow-panel backdrop-blur">
+                    <div class="grid gap-5 sm:grid-cols-2">
+                        <div class="rounded-[1.5rem] bg-ink p-5 text-white">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-[0.2em] text-white/65">Focus</span>
+                                <i data-lucide="cpu" class="h-4 w-4 text-mist"></i>
+                            </div>
+                            <p class="mt-4 text-2xl font-bold">AI + Full Stack</p>
+                            <p class="mt-2 text-sm leading-6 text-white/72">MERN, Django, Next.js, FastAPI, and product-minded automation.</p>
+                        </div>
+                        <div class="rounded-[1.5rem] border border-ink/10 bg-mist/60 p-5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-[0.2em] text-slate">Top Stack</span>
+                                <i data-lucide="layers-3" class="h-4 w-4 text-pine"></i>
+                            </div>
+                            <ul class="mt-4 space-y-2 text-sm leading-6 text-slate">
+                                <li>React.js and Tailwind CSS</li>
+                                <li>Node.js, Express.js, MongoDB</li>
+                                <li>Gemini AI, PDF parsing, OCR</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-[1.5rem] border border-ink/10 bg-white p-5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-[0.2em] text-slate">Signals</span>
+                                <i data-lucide="badge-check" class="h-4 w-4 text-coral"></i>
+                            </div>
+                            <p class="mt-4 text-3xl font-bold text-ink">3</p>
+                            <p class="mt-2 text-sm leading-6 text-slate">Public flagship projects that map directly to resume themes.</p>
+                        </div>
+                        <div class="rounded-[1.5rem] border border-ink/10 bg-white p-5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-[0.2em] text-slate">Education</span>
+                                <i data-lucide="graduation-cap" class="h-4 w-4 text-plum"></i>
+                            </div>
+                            <p class="mt-4 text-lg font-bold text-ink">B.Tech CSE</p>
+                            <p class="mt-2 text-sm leading-6 text-slate">Vellore Institute of Technology, Bhopal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="mx-auto max-w-6xl px-5 py-16 lg:px-8 lg:py-24">
+            <div class="mb-12 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+                <div class="max-w-2xl">
+                    <p class="text-sm font-semibold uppercase tracking-[0.22em] text-pine">Top 3 GitHub Projects</p>
+                    <h2 class="mt-3 text-4xl font-bold text-ink sm:text-5xl">Technical work with real product texture.</h2>
+                </div>
+                <p class="max-w-xl text-base leading-7 text-slate">
+                    Ranked from your public GitHub repositories by technical depth, breadth of stack, and how strongly they support the story in your resume.
+                </p>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-3">
+                <article class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-pine/10 text-pine">
+                            <i data-lucide="book-open-text" class="h-6 w-6"></i>
+                        </div>
+                        <a href="https://github.com/chavanarjun/document-intelligence" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-sm font-medium text-slate transition hover:text-ink">
+                            Repo
+                            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                        </a>
+                    </div>
+                    <p class="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-pine">01</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">BookBrain / Document Intelligence</h3>
+                    <p class="mt-4 text-sm leading-7 text-slate">
+                        A multi-layer AI platform that scrapes book data, enriches it with LLM-generated insights, and supports natural-language Q&amp;A through a RAG pipeline. It stands out for combining Django REST APIs, a Next.js frontend, FAISS vector search, Selenium scraping, and source-grounded chat in one cohesive product.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-2 text-xs font-medium">
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Django</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Next.js</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">TypeScript</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">FAISS</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Selenium</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">OpenAI-compatible LLMs</span>
+                    </div>
+                </article>
+
+                <article class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+                            <i data-lucide="file-search-2" class="h-6 w-6"></i>
+                        </div>
+                        <a href="https://github.com/chavanarjun/ai-resume-interview" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-sm font-medium text-slate transition hover:text-ink">
+                            Repo
+                            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                        </a>
+                    </div>
+                    <p class="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-coral">02</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Interview Prep AI</h3>
+                    <p class="mt-4 text-sm leading-7 text-slate">
+                        A full-stack interview preparation product that pairs resume parsing with Gemini-powered evaluation and dynamic mock interview flows. The repo shows a practical AI feature set built on a MERN-style backend, file uploads, PDF parsing, schema validation, and a React frontend delivered with Vite.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-2 text-xs font-medium">
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">React</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Vite</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Node.js</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Express</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Gemini AI</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Puppeteer</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">pdf-parse</span>
+                    </div>
+                </article>
+
+                <article class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-plum/10 text-plum">
+                            <i data-lucide="wallet-cards" class="h-6 w-6"></i>
+                        </div>
+                        <a href="https://github.com/chavanarjun/backend-transaction-system" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-sm font-medium text-slate transition hover:text-ink">
+                            Repo
+                            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                        </a>
+                    </div>
+                    <p class="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-plum">03</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Ledger Payment System</h3>
+                    <p class="mt-4 text-sm leading-7 text-slate">
+                        A structured transaction platform centered on authentication, account management, and transaction routing. Its impact comes from turning accounting logic into an accessible web workflow with JWT-based auth, MongoDB persistence, email notifications, and a companion React interface for day-to-day use.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-2 text-xs font-medium">
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">React</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Node.js</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Express</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">MongoDB</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">JWT</span>
+                        <span class="rounded-full bg-mist px-3 py-1.5 text-ink">Nodemailer</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="mx-auto max-w-6xl px-5 py-16 lg:px-8 lg:py-24">
+            <div class="mb-12 max-w-2xl">
+                <p class="text-sm font-semibold uppercase tracking-[0.22em] text-coral">Skills Cloud</p>
+                <h2 class="mt-3 text-4xl font-bold text-ink sm:text-5xl">A stack that moves comfortably between product UI, APIs, and AI services.</h2>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-3">
+                <section class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-center gap-3">
+                        <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-pine/10 text-pine">
+                            <i data-lucide="code-2" class="h-5 w-5"></i>
+                        </span>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Languages</p>
+                            <h3 class="text-xl font-bold text-ink">Core foundations</h3>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">C++</span>
+                        <span class="skill-pill">JavaScript</span>
+                        <span class="skill-pill">Node.js</span>
+                        <span class="skill-pill">SQL</span>
+                        <span class="skill-pill">SCSS</span>
+                    </div>
+                </section>
+
+                <section class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-center gap-3">
+                        <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-coral/10 text-coral">
+                            <i data-lucide="layout-template" class="h-5 w-5"></i>
+                        </span>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Frameworks</p>
+                            <h3 class="text-xl font-bold text-ink">Product-building layer</h3>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <span class="skill-pill">React.js</span>
+                        <span class="skill-pill">Express.js</span>
+                        <span class="skill-pill">Redux</span>
+                        <span class="skill-pill">Tailwind CSS</span>
+                        <span class="skill-pill">ShadCN UI</span>
+                        <span class="skill-pill">Streamlit</span>
+                    </div>
+                </section>
+
+                <section class="reveal rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-panel">
+                    <div class="flex items-center gap-3">
+                        <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-plum/10 text-plum">
+                            <i data-lucide="wrench" class="h-5 w-5"></i>
+                        </span>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Tools</p>
+                            <h3 class="text-xl font-bold text-ink">Delivery and AI workflow</h3>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <span class="skill-pill">MongoDB</span>
+                        <span class="skill-pill">Firebase Auth</span>
+                        <span class="skill-pill">Cloudinary</span>
+                        <span class="skill-pill">Git / GitHub</span>
+                        <span class="skill-pill">Google Gemini AI</span>
+                        <span class="skill-pill">LLMs</span>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section id="experience" class="mx-auto max-w-6xl px-5 py-16 lg:px-8 lg:py-24">
+            <div class="mb-12 max-w-3xl">
+                <p class="text-sm font-semibold uppercase tracking-[0.22em] text-pine">Experience Timeline</p>
+                <h2 class="mt-3 text-4xl font-bold text-ink sm:text-5xl">A simplified path through education, certifications, and hands-on product work.</h2>
+                <p class="mt-4 text-base leading-7 text-slate">
+                    The provided resume does not list formal job titles, so this timeline highlights the strongest experience signals available in the document.
+                </p>
+            </div>
+
+            <div class="relative space-y-8 border-l border-ink/10 pl-8">
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-pine"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Education</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">B.Tech in Computer Science and Engineering</h3>
+                    <p class="mt-2 text-base text-slate">Vellore Institute of Technology, Bhopal</p>
+                </article>
+
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-coral"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Certification</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">AWS Solutions Architect - Associate</h3>
+                    <p class="mt-2 text-base text-slate">Credentialed through Ethnus with focus on cloud architecture fundamentals.</p>
+                </article>
+
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-plum"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Certification</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Gen AI using IBM Watsonx</h3>
+                    <p class="mt-2 text-base text-slate">Added formal grounding in generative AI workflows and enterprise-facing AI concepts.</p>
+                </article>
+
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-pine"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Project Experience</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Ledger Payment System</h3>
+                    <p class="mt-2 text-base text-slate">Implemented double-entry accounting flows, JWT authentication, email alerts, and full-stack transaction management.</p>
+                </article>
+
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-coral"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Project Experience</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Interview Prep AI</h3>
+                    <p class="mt-2 text-base text-slate">Built an AI-assisted mock interview experience using Gemini, Puppeteer, PDF parsing, and a MERN-style application structure.</p>
+                </article>
+
+                <article class="reveal timeline-entry">
+                    <span class="timeline-dot bg-plum"></span>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate">Project Experience</p>
+                    <h3 class="mt-2 text-2xl font-bold text-ink">Invoice Processing Dashboard</h3>
+                    <p class="mt-2 text-base text-slate">Created a FastAPI dashboard with OCR and PDF parsing to support search, export, and structured document storage.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="mx-auto max-w-6xl px-5 py-16 lg:px-8 lg:py-24">
+            <div class="rounded-[2.5rem] border border-ink/10 bg-ink px-6 py-10 text-white shadow-panel sm:px-10">
+                <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+                    <div>
+                        <p class="text-sm font-semibold uppercase tracking-[0.22em] text-mist/70">Contact</p>
+                        <h2 class="mt-3 max-w-2xl text-4xl font-bold sm:text-5xl">Ready for teams that care about thoughtful products and solid execution.</h2>
+                        <p class="mt-5 max-w-2xl text-base leading-8 text-white/74">
+                            This portfolio is tuned to your current public profile and resume. As your GitHub profile expands with more production-ready repositories, this layout can evolve into a stronger hiring asset very quickly.
+                        </p>
+                    </div>
+                    <div class="grid gap-4">
+                        <a href="mailto:arjunchavan060804@gmail.com" class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-5 py-4 transition hover:border-white/20 hover:bg-white/10">
+                            <span>
+                                <span class="block text-xs uppercase tracking-[0.18em] text-white/55">Email</span>
+                                <span class="mt-1 block text-base font-medium">arjunchavan060804@gmail.com</span>
+                            </span>
+                            <i data-lucide="mail" class="h-5 w-5 text-mist"></i>
+                        </a>
+                        <a href="tel:+917506704030" class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-5 py-4 transition hover:border-white/20 hover:bg-white/10">
+                            <span>
+                                <span class="block text-xs uppercase tracking-[0.18em] text-white/55">Phone</span>
+                                <span class="mt-1 block text-base font-medium">+91 7506704030</span>
+                            </span>
+                            <i data-lucide="phone" class="h-5 w-5 text-mist"></i>
+                        </a>
+                        <a href="https://github.com/chavanarjun" target="_blank" rel="noreferrer" class="flex items-center justify-between rounded-[1.5rem] border border-white/10 bg-white/5 px-5 py-4 transition hover:border-white/20 hover:bg-white/10">
+                            <span>
+                                <span class="block text-xs uppercase tracking-[0.18em] text-white/55">GitHub</span>
+                                <span class="mt-1 block text-base font-medium">github.com/chavanarjun</span>
+                            </span>
+                            <i data-lucide="github" class="h-5 w-5 text-mist"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mx-auto max-w-6xl px-5 pb-10 pt-4 text-sm text-slate lg:px-8">
+        <div class="flex flex-col gap-2 border-t border-ink/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <p>Built as a single-page portfolio in HTML, Tailwind CSS, and Lucide icons.</p>
+            <p>Source signals: resume PDF and public GitHub profile.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
